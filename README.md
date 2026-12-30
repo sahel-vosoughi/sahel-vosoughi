@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**sahel-vosoughi/sahel-vosoughi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Sahel Vosoughi 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Computer Engineering Student | Aspiring Software Developer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Interested in building practical software solutions
+  and creating clean, user-friendly web experiences.
+</p>
+
+---
+
+### 👩🏻‍💻 About Me
+
+- 🎓 Computer Engineering student at the University of Guilan.
+- 💻 Interested in Frontend Development and Software Engineering.
+- 🌱 Continuously learning and improving my development skills.
+- 🤝 Experienced in academic teaching assistance and collaborative development.
+- 🎯 Currently exploring software development internship opportunities.
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+
+`Java` `JavaScript` `Python` `C++` `C` `SQL`
+
+**Web Development**
+
+`HTML5` `CSS3` `Tailwind CSS` `WordPress` `Elementor`
+
+**Tools & Technologies**
+
+`Git` `GitHub` `VS Code` `Figma`
+
+### 🎓 Academic Background
+
+**B.Sc. in Computer Engineering**  
+University of Guilan
+
+### 📫 Connect With Me
+
+- LinkedIn: [Sahel Vosoughi](YOUR_LINKEDIN_URL)
+
+---
+
+<p align="center">
+  <i>Always learning, building, and improving.</i>
+</p>
